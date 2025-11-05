@@ -10,7 +10,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Check token presence
-if BOT_TOKEN == "YOUR_TELEGRAM_BOT_TOKEN_HERE" or not BOT_TOKEN:
+if BOT_TOKEN == "8497243400:AAHEWY2hTG6_6wbVWVB-z1JmUqCtaVbi61I" or not BOT_TOKEN:
     logger.warning("BOT_TOKEN is not set. Please set BOT_TOKEN env var or edit config.py before running.")
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher(bot)

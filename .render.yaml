@@ -2,5 +2,10 @@ services:
   - type: web
     name: NexyraTradingBot
     env: python
-    buildCommand: pip install -r requirements.txt
+    plan: free
+    region: frankfurt
+    runtime: python311
+    buildCommand: |
+      pip install --upgrade pip
+      pip install -r requirements.txt
     startCommand: python bot.py
